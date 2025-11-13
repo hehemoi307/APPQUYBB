@@ -1,0 +1,4 @@
+# Ignore specific broken or unready files
+
+# You can add other files to ignore during initial linting
+# src/screens/someOtherBrokenFile.tsx
